@@ -1,5 +1,7 @@
 Welcome to the SS.Fuzzing wiki!
 
+Deadline: 30-11-2020
+
 
 Who fuzzes what:
 * Zzuf -> Bart & Floris
