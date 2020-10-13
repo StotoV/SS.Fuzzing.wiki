@@ -9,4 +9,4 @@ Who fuzzes what:
 * Radamza -> Vincen, Zoe
 
 Next meeting:
-13-10-2020 11:00
+20-10-2020 11:00
